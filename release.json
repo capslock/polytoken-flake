@@ -1,10 +1,10 @@
 {
   "channel": "latest",
-  "version": "0.10.5",
+  "version": "0.10.6",
   "platforms": {
     "x86_64-linux": {
       "path": "linux-amd64/polytoken",
-      "hash": "sha256-J1OjD6ySK6J3FuimHYZI+vc+a61dwsZ9ZMsvRz3XbIA="
+      "hash": "sha256-2LtB7oo963x3NgZOUtXq/XA6A2zdgaYEqpN91QoiJuA="
     }
   }
 }
